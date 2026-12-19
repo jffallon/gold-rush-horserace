@@ -1,0 +1,8 @@
+# Gold Rush colour scheme for the app (Streamlit reads this file automatically
+# when you run "streamlit run app.py" from this folder).
+[theme]
+base = "dark"
+primaryColor = "#E6B325"              # gold: sliders, buttons, selected tab
+backgroundColor = "#17130E"           # dark mine-shaft brown
+secondaryBackgroundColor = "#2A2117"  # sidebar and tables
+textColor = "#F5E6C4"                 # warm cream text
